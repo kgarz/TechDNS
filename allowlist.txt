@@ -9,4 +9,4 @@ trace.svc.ui.com
 global.turn.ui.com
 *.turn.ui.com
 click.cash.app*
-
+*.bizrate.com
